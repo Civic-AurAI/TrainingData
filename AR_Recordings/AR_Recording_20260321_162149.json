@@ -1,0 +1,804 @@
+{
+  "frames": [
+    {
+      "timestamp": 1774135309871,
+      "latitude": 37.78240359556391,
+      "longitude": -122.40998610399667,
+      "altitude": -18.03081235010177,
+      "heading": 18.474636390035965,
+      "headingAccuracy": 1.8726647786867598,
+      "horizontalAccuracy": 0.5126296452337863,
+      "verticalAccuracy": 0.3737205039730087
+    },
+    {
+      "timestamp": 1774135310107,
+      "latitude": 37.78240353736388,
+      "longitude": -122.40998606775408,
+      "altitude": -18.034297628328204,
+      "heading": 19.610884010406494,
+      "headingAccuracy": 1.8731314271247599,
+      "horizontalAccuracy": 0.5130845949907376,
+      "verticalAccuracy": 0.3740325377591474
+    },
+    {
+      "timestamp": 1774135310343,
+      "latitude": 37.78240349041663,
+      "longitude": -122.4099859870691,
+      "altitude": -18.03519700281322,
+      "heading": 18.19844429453293,
+      "headingAccuracy": 1.87359807556076,
+      "horizontalAccuracy": 0.5135391416856989,
+      "verticalAccuracy": 0.3743443114701664
+    },
+    {
+      "timestamp": 1774135310570,
+      "latitude": 37.78240346856768,
+      "longitude": -122.40998576756915,
+      "altitude": -18.036405160091817,
+      "heading": 16.960511366901216,
+      "headingAccuracy": 1.87406472399876,
+      "horizontalAccuracy": 0.5139932863624945,
+      "verticalAccuracy": 0.374655825798345
+    },
+    {
+      "timestamp": 1774135310775,
+      "latitude": 37.78240342181487,
+      "longitude": -122.40998580616035,
+      "altitude": -18.041091172024608,
+      "heading": 17.16991595859567,
+      "headingAccuracy": 1.8744647083727601,
+      "horizontalAccuracy": 0.5143822341643592,
+      "verticalAccuracy": 0.3749226319755044
+    },
+    {
+      "timestamp": 1774135311005,
+      "latitude": 37.782403424386274,
+      "longitude": -122.40998580007381,
+      "altitude": -18.040018958970904,
+      "heading": 17.028296707023486,
+      "headingAccuracy": 1.8748646513427598,
+      "horizontalAccuracy": 0.5147708478454316,
+      "verticalAccuracy": 0.37518922086708834
+    },
+    {
+      "timestamp": 1774135311218,
+      "latitude": 37.7824034564612,
+      "longitude": -122.40998572272308,
+      "altitude": -18.039695156738162,
+      "heading": 13.65978334105796,
+      "headingAccuracy": 1.87533127020476,
+      "horizontalAccuracy": 0.5152238781565315,
+      "verticalAccuracy": 0.37550001453621923
+    },
+    {
+      "timestamp": 1774135311456,
+      "latitude": 37.78240364429365,
+      "longitude": -122.40998583442762,
+      "altitude": -18.043595707044005,
+      "heading": 10.865559437980876,
+      "headingAccuracy": 1.8757979659627597,
+      "horizontalAccuracy": 0.5156765850404316,
+      "verticalAccuracy": 0.37581060232169605
+    },
+    {
+      "timestamp": 1774135311670,
+      "latitude": 37.78240373799068,
+      "longitude": -122.40998593828506,
+      "altitude": -18.04113552439958,
+      "heading": 8.722748944754155,
+      "headingAccuracy": 1.8762645256747599,
+      "horizontalAccuracy": 0.5161287630752429,
+      "verticalAccuracy": 0.3761208431751385
+    },
+    {
+      "timestamp": 1774135311872,
+      "latitude": 37.78240359820238,
+      "longitude": -122.4099858435614,
+      "altitude": -18.03041910752654,
+      "heading": 5.614775049358949,
+      "headingAccuracy": 1.8766644627287596,
+      "horizontalAccuracy": 0.5165160570017439,
+      "verticalAccuracy": 0.3763865794429027
+    },
+    {
+      "timestamp": 1774135312075,
+      "latitude": 37.7824040041837,
+      "longitude": -122.40998609740544,
+      "altitude": -18.009167631156743,
+      "heading": 1.3926245887885733,
+      "headingAccuracy": 1.8770643524647597,
+      "horizontalAccuracy": 0.5169030149196305,
+      "verticalAccuracy": 0.37665209689626483
+    },
+    {
+      "timestamp": 1774135312304,
+      "latitude": 37.78240440469406,
+      "longitude": -122.40998622456522,
+      "altitude": -17.99313538055867,
+      "heading": -2.0444960157475305,
+      "headingAccuracy": 1.87753091809076,
+      "horizontalAccuracy": 0.5173541266689842,
+      "verticalAccuracy": 0.3769616492256605
+    },
+    {
+      "timestamp": 1774135312534,
+      "latitude": 37.78240472930753,
+      "longitude": -122.40998626830998,
+      "altitude": -17.989635934121907,
+      "heading": -6.084047137438063,
+      "headingAccuracy": 1.87799756652876,
+      "horizontalAccuracy": 0.5178049253725141,
+      "verticalAccuracy": 0.37727100244429396
+    },
+    {
+      "timestamp": 1774135312736,
+      "latitude": 37.782404740767596,
+      "longitude": -122.40998611451042,
+      "altitude": -17.98241542559117,
+      "heading": -9.264259139204633,
+      "headingAccuracy": 1.87839756864876,
+      "horizontalAccuracy": 0.5181910292676971,
+      "verticalAccuracy": 0.37753597231501257
+    },
+    {
+      "timestamp": 1774135312937,
+      "latitude": 37.78240490855254,
+      "longitude": -122.409985805326,
+      "altitude": -17.960895660333335,
+      "heading": -12.7058951046839,
+      "headingAccuracy": 1.8787975530247598,
+      "horizontalAccuracy": 0.5185768284980319,
+      "verticalAccuracy": 0.37780074472435843
+    },
+    {
+      "timestamp": 1774135313139,
+      "latitude": 37.78240510076852,
+      "longitude": -122.40998546697732,
+      "altitude": -17.925934362225235,
+      "heading": -16.191449716014855,
+      "headingAccuracy": 1.87919755514276,
+      "horizontalAccuracy": 0.5189623580026451,
+      "verticalAccuracy": 0.37806534345624904
+    },
+    {
+      "timestamp": 1774135313370,
+      "latitude": 37.782405383366545,
+      "longitude": -122.40998517535449,
+      "altitude": -17.89765692036599,
+      "heading": -19.553769710388263,
+      "headingAccuracy": 1.8796642035787599,
+      "horizontalAccuracy": 0.5194117608387021,
+      "verticalAccuracy": 0.3783737944186889
+    },
+    {
+      "timestamp": 1774135313573,
+      "latitude": 37.78240554458962,
+      "longitude": -122.40998490014515,
+      "altitude": -17.883516209200025,
+      "heading": -18.572835091425045,
+      "headingAccuracy": 1.88006418795276,
+      "horizontalAccuracy": 0.5197966540374909,
+      "verticalAccuracy": 0.3786379809432569
+    },
+    {
+      "timestamp": 1774135313778,
+      "latitude": 37.7824056120458,
+      "longitude": -122.40998472480531,
+      "altitude": -17.86990611255169,
+      "heading": -18.083813899594634,
+      "headingAccuracy": 1.8803975082667599,
+      "horizontalAccuracy": 0.5201171808295882,
+      "verticalAccuracy": 0.37885799561080746
+    },
+    {
+      "timestamp": 1774135314005,
+      "latitude": 37.78240596999344,
+      "longitude": -122.40998492591464,
+      "altitude": -17.904646932147443,
+      "heading": -17.363187897818747,
+      "headingAccuracy": 1.8809308207667599,
+      "horizontalAccuracy": 0.520629613304346,
+      "verticalAccuracy": 0.37920975347810415
+    },
+    {
+      "timestamp": 1774135314250,
+      "latitude": 37.78240613866909,
+      "longitude": -122.40998504715886,
+      "altitude": -17.930943396873772,
+      "heading": -16.8624055520888,
+      "headingAccuracy": 1.88139746920276,
+      "horizontalAccuracy": 0.52107757836225,
+      "verticalAccuracy": 0.37951727413187736
+    },
+    {
+      "timestamp": 1774135314470,
+      "latitude": 37.78240620584771,
+      "longitude": -122.40998501086372,
+      "altitude": -17.92923588771373,
+      "heading": -17.982989575300984,
+      "headingAccuracy": 1.88186411764076,
+      "horizontalAccuracy": 0.521525158626787,
+      "verticalAccuracy": 0.37982454582696695
+    },
+    {
+      "timestamp": 1774135314670,
+      "latitude": 37.78240619532,
+      "longitude": -122.40998508227732,
+      "altitude": -17.930445043370128,
+      "heading": -20.533184946851552,
+      "headingAccuracy": 1.8822641020147601,
+      "horizontalAccuracy": 0.5219084933948647,
+      "verticalAccuracy": 0.38008772379104777
+    },
+    {
+      "timestamp": 1774135314904,
+      "latitude": 37.78240621208471,
+      "longitude": -122.40998512564833,
+      "altitude": -17.932387379929423,
+      "heading": -21.868948237282076,
+      "headingAccuracy": 1.8827307504527602,
+      "horizontalAccuracy": 0.522355361725186,
+      "verticalAccuracy": 0.38039453464568507
+    },
+    {
+      "timestamp": 1774135315107,
+      "latitude": 37.78240625767414,
+      "longitude": -122.40998514778326,
+      "altitude": -17.93514975719154,
+      "heading": -21.01762264258585,
+      "headingAccuracy": 1.88313073482876,
+      "horizontalAccuracy": 0.5227380876619759,
+      "verticalAccuracy": 0.38065731857256796
+    },
+    {
+      "timestamp": 1774135315311,
+      "latitude": 37.78240628776136,
+      "longitude": -122.40998516513622,
+      "altitude": -17.93673579208553,
+      "heading": -20.974109686021087,
+      "headingAccuracy": 1.8835307192027602,
+      "horizontalAccuracy": 0.5231205335893455,
+      "verticalAccuracy": 0.3809199212085864
+    },
+    {
+      "timestamp": 1774135315544,
+      "latitude": 37.78240622692238,
+      "longitude": -122.40998535315539,
+      "altitude": -17.942682622931898,
+      "heading": -25.52078185537433,
+      "headingAccuracy": 1.8839973676387598,
+      "horizontalAccuracy": 0.5235663674921811,
+      "verticalAccuracy": 0.3812260622273872
+    },
+    {
+      "timestamp": 1774135315768,
+      "latitude": 37.7824060473168,
+      "longitude": -122.40998577052477,
+      "altitude": -17.952881082892418,
+      "heading": -33.6525180959174,
+      "headingAccuracy": 1.8844640160767598,
+      "horizontalAccuracy": 0.5240118221712154,
+      "verticalAccuracy": 0.3815319574716641
+    },
+    {
+      "timestamp": 1774135316004,
+      "latitude": 37.782405775873556,
+      "longitude": -122.40998626819703,
+      "altitude": -17.965619296766818,
+      "heading": -42.86751162426513,
+      "headingAccuracy": 1.8849306112807602,
+      "horizontalAccuracy": 0.5244568477919356,
+      "verticalAccuracy": 0.38183757274200203
+    },
+    {
+      "timestamp": 1774135316204,
+      "latitude": 37.782405495076524,
+      "longitude": -122.40998668242912,
+      "altitude": -17.973291950300336,
+      "heading": -50.0038468194808,
+      "headingAccuracy": 1.8852639315927597,
+      "horizontalAccuracy": 0.5247745284440846,
+      "verticalAccuracy": 0.3820557445159619
+    },
+    {
+      "timestamp": 1774135316434,
+      "latitude": 37.782405030707075,
+      "longitude": -122.40998732194119,
+      "altitude": -17.98719240911305,
+      "heading": -59.23823707872742,
+      "headingAccuracy": 1.88573066875276,
+      "horizontalAccuracy": 0.525219043042922,
+      "verticalAccuracy": 0.3823610338233156
+    },
+    {
+      "timestamp": 1774135316637,
+      "latitude": 37.782404599269704,
+      "longitude": -122.40998783778433,
+      "altitude": -18.003231364302337,
+      "heading": -65.58201844385972,
+      "headingAccuracy": 1.88619742957676,
+      "horizontalAccuracy": 0.5256632042153903,
+      "verticalAccuracy": 0.382666095089918
+    },
+    {
+      "timestamp": 1774135316846,
+      "latitude": 37.78240427931197,
+      "longitude": -122.4099880861471,
+      "altitude": -18.009155738167465,
+      "heading": -68.93620481622193,
+      "headingAccuracy": 1.88659750267476,
+      "horizontalAccuracy": 0.5260436080064002,
+      "verticalAccuracy": 0.3829273778668302
+    },
+    {
+      "timestamp": 1774135317046,
+      "latitude": 37.78240407912904,
+      "longitude": -122.40998828303148,
+      "altitude": -18.018028276972473,
+      "heading": -70.2102030803641,
+      "headingAccuracy": 1.88699762831076,
+      "horizontalAccuracy": 0.526423786765361,
+      "verticalAccuracy": 0.3831885168242584
+    },
+    {
+      "timestamp": 1774135317270,
+      "latitude": 37.78240387994945,
+      "longitude": -122.40998842116437,
+      "altitude": -18.019910567440093,
+      "heading": -71.00606787575552,
+      "headingAccuracy": 1.88746421829876,
+      "horizontalAccuracy": 0.5268667700241192,
+      "verticalAccuracy": 0.3834928087001229
+    },
+    {
+      "timestamp": 1774135317472,
+      "latitude": 37.78240378954844,
+      "longitude": -122.40998849761178,
+      "altitude": -18.02406175620854,
+      "heading": -71.01447047202714,
+      "headingAccuracy": 1.88779753861076,
+      "horizontalAccuracy": 0.5271829983170933,
+      "verticalAccuracy": 0.3837100395269284
+    },
+    {
+      "timestamp": 1774135317706,
+      "latitude": 37.782403801396356,
+      "longitude": -122.40998841022059,
+      "altitude": -18.01831898279488,
+      "heading": -71.24133675225693,
+      "headingAccuracy": 1.8883308274487598,
+      "horizontalAccuracy": 0.5276885468955079,
+      "verticalAccuracy": 0.3840573380117409
+    },
+    {
+      "timestamp": 1774135317938,
+      "latitude": 37.78240375381396,
+      "longitude": -122.40998842517395,
+      "altitude": -18.018850001506507,
+      "heading": -71.61248963149798,
+      "headingAccuracy": 1.8887974758867598,
+      "horizontalAccuracy": 0.5281305245679064,
+      "verticalAccuracy": 0.38436098017616865
+    },
+    {
+      "timestamp": 1774135318146,
+      "latitude": 37.78240367319668,
+      "longitude": -122.40998851876343,
+      "altitude": -18.021376901306212,
+      "heading": -72.76200849265246,
+      "headingAccuracy": 1.88919746026076,
+      "horizontalAccuracy": 0.52850906842135,
+      "verticalAccuracy": 0.3846210540515874
+    },
+    {
+      "timestamp": 1774135318368,
+      "latitude": 37.78240353275172,
+      "longitude": -122.40998878501377,
+      "altitude": -18.02767223957926,
+      "heading": -76.02107615030557,
+      "headingAccuracy": 1.88966410869676,
+      "horizontalAccuracy": 0.5289503605766616,
+      "verticalAccuracy": 0.38492425140951697
+    },
+    {
+      "timestamp": 1774135318576,
+      "latitude": 37.78240335901465,
+      "longitude": -122.40998922650816,
+      "altitude": -18.035352072678506,
+      "heading": -82.42624136817828,
+      "headingAccuracy": 1.8900641418907598,
+      "horizontalAccuracy": 0.5293283643650076,
+      "verticalAccuracy": 0.3851839764930815
+    },
+    {
+      "timestamp": 1774135318804,
+      "latitude": 37.78240312993116,
+      "longitude": -122.40999002174021,
+      "altitude": -18.03473449125886,
+      "heading": -92.67568134396515,
+      "headingAccuracy": 1.89053091304676,
+      "horizontalAccuracy": 0.5297690900438095,
+      "verticalAccuracy": 0.38548681045725974
+    },
+    {
+      "timestamp": 1774135319005,
+      "latitude": 37.782402958921786,
+      "longitude": -122.40999081684502,
+      "altitude": -18.02255878318101,
+      "heading": -101.85182213841055,
+      "headingAccuracy": 1.8909310867007598,
+      "horizontalAccuracy": 0.5301466426298869,
+      "verticalAccuracy": 0.3857462476701701
+    },
+    {
+      "timestamp": 1774135319206,
+      "latitude": 37.782402836277754,
+      "longitude": -122.40999156803234,
+      "altitude": -18.011014878749847,
+      "heading": -108.43750141699746,
+      "headingAccuracy": 1.8913312958467599,
+      "horizontalAccuracy": 0.5305239599524972,
+      "verticalAccuracy": 0.38600553353375444
+    },
+    {
+      "timestamp": 1774135319411,
+      "latitude": 37.78240256824659,
+      "longitude": -122.40999236985381,
+      "altitude": -18.005605452694,
+      "heading": -113.7459120194378,
+      "headingAccuracy": 1.89173142218076,
+      "horizontalAccuracy": 0.530900931171686,
+      "verticalAccuracy": 0.3862645916782871
+    },
+    {
+      "timestamp": 1774135319612,
+      "latitude": 37.78240206522288,
+      "longitude": -122.40999341572544,
+      "altitude": -18.009865805506706,
+      "heading": -116.57797719268929,
+      "headingAccuracy": 1.89213148344876,
+      "horizontalAccuracy": 0.5312775738005459,
+      "verticalAccuracy": 0.3865234339363692
+    },
+    {
+      "timestamp": 1774135319841,
+      "latitude": 37.78240115211044,
+      "longitude": -122.40999486610521,
+      "altitude": -18.00822847802192,
+      "heading": -117.41383692633627,
+      "headingAccuracy": 1.8925981792067599,
+      "horizontalAccuracy": 0.5317166132890232,
+      "verticalAccuracy": 0.3868251700636977
+    },
+    {
+      "timestamp": 1774135320067,
+      "latitude": 37.7824001415922,
+      "longitude": -122.40999640122743,
+      "altitude": -17.99438730161637,
+      "heading": -118.74389261442677,
+      "headingAccuracy": 1.89306486905076,
+      "horizontalAccuracy": 0.5321552850522427,
+      "verticalAccuracy": 0.3871266671250166
+    },
+    {
+      "timestamp": 1774135320270,
+      "latitude": 37.78239940318147,
+      "longitude": -122.40999759271284,
+      "altitude": -17.992859999649227,
+      "heading": -120.0780091165071,
+      "headingAccuracy": 1.8934648652547599,
+      "horizontalAccuracy": 0.5325309795279434,
+      "verticalAccuracy": 0.3873848912352762
+    },
+    {
+      "timestamp": 1774135320515,
+      "latitude": 37.782398568370404,
+      "longitude": -122.40999918314829,
+      "altitude": -18.005985448136926,
+      "heading": -122.38218227656623,
+      "headingAccuracy": 1.89393151369076,
+      "horizontalAccuracy": 0.5329689421311345,
+      "verticalAccuracy": 0.3876859263527329
+    },
+    {
+      "timestamp": 1774135320725,
+      "latitude": 37.78239785529829,
+      "longitude": -122.41000054854607,
+      "altitude": -17.996761152520776,
+      "heading": -127.23710614225736,
+      "headingAccuracy": 1.8943314980667598,
+      "horizontalAccuracy": 0.5333440524070786,
+      "verticalAccuracy": 0.38794377053170004
+    },
+    {
+      "timestamp": 1774135320938,
+      "latitude": 37.782397013018695,
+      "longitude": -122.41000194371378,
+      "altitude": -17.986663135699928,
+      "heading": -129.29842859119415,
+      "headingAccuracy": 1.89479813467276,
+      "horizontalAccuracy": 0.5337813367612391,
+      "verticalAccuracy": 0.38824436475851404
+    },
+    {
+      "timestamp": 1774135321149,
+      "latitude": 37.782396027804076,
+      "longitude": -122.41000335166721,
+      "altitude": -18.003944447264075,
+      "heading": -128.3607941776685,
+      "headingAccuracy": 1.89519810721876,
+      "horizontalAccuracy": 0.5341558655442384,
+      "verticalAccuracy": 0.388501830581328
+    },
+    {
+      "timestamp": 1774135321366,
+      "latitude": 37.78239464615267,
+      "longitude": -122.41000487320542,
+      "altitude": -18.00347339641303,
+      "heading": -126.44714069225492,
+      "headingAccuracy": 1.8956647734007601,
+      "horizontalAccuracy": 0.5345925136924047,
+      "verticalAccuracy": 0.38880201213135895
+    },
+    {
+      "timestamp": 1774135321577,
+      "latitude": 37.78239362472156,
+      "longitude": -122.41000609247928,
+      "altitude": -17.983126706443727,
+      "heading": -125.62547242990546,
+      "headingAccuracy": 1.89606475777276,
+      "horizontalAccuracy": 0.5349664855855558,
+      "verticalAccuracy": 0.3890591165768979
+    },
+    {
+      "timestamp": 1774135321808,
+      "latitude": 37.78239248947796,
+      "longitude": -122.41000768805236,
+      "altitude": -17.993857206776738,
+      "heading": -126.96124695471197,
+      "headingAccuracy": 1.8965314062107599,
+      "horizontalAccuracy": 0.535402456015717,
+      "verticalAccuracy": 0.38935885714941093
+    },
+    {
+      "timestamp": 1774135322021,
+      "latitude": 37.782391284199235,
+      "longitude": -122.41000952038596,
+      "altitude": -18.004641100764275,
+      "heading": -127.99475023624532,
+      "headingAccuracy": 1.8969313905867597,
+      "horizontalAccuracy": 0.535775862782009,
+      "verticalAccuracy": 0.38961559385187783
+    },
+    {
+      "timestamp": 1774135322239,
+      "latitude": 37.7823899311411,
+      "longitude": -122.41001150623478,
+      "altitude": -17.98046637699008,
+      "heading": -128.82352290053728,
+      "headingAccuracy": 1.8973980390247598,
+      "horizontalAccuracy": 0.5362111753022155,
+      "verticalAccuracy": 0.3899149064223806
+    },
+    {
+      "timestamp": 1774135322440,
+      "latitude": 37.782388831820434,
+      "longitude": -122.41001295262409,
+      "altitude": -17.97798400465399,
+      "heading": -128.13434393661092,
+      "headingAccuracy": 1.89779802339876,
+      "horizontalAccuracy": 0.5365840191533812,
+      "verticalAccuracy": 0.3901712774148823
+    },
+    {
+      "timestamp": 1774135322670,
+      "latitude": 37.78238741809104,
+      "longitude": -122.41001455900343,
+      "altitude": -17.98486359603703,
+      "heading": -125.67224273812023,
+      "headingAccuracy": 1.89826468366476,
+      "horizontalAccuracy": 0.5370186875037856,
+      "verticalAccuracy": 0.390470171717468
+    },
+    {
+      "timestamp": 1774135322875,
+      "latitude": 37.78238633386642,
+      "longitude": -122.41001575500704,
+      "altitude": -17.96354996971786,
+      "heading": -124.07014327429185,
+      "headingAccuracy": 1.89866467987076,
+      "horizontalAccuracy": 0.5373909820395077,
+      "verticalAccuracy": 0.39072618604461434
+    },
+    {
+      "timestamp": 1774135323108,
+      "latitude": 37.782385193024204,
+      "longitude": -122.41001740292927,
+      "altitude": -17.96647788863629,
+      "heading": -121.6693398284394,
+      "headingAccuracy": 1.8991313283087599,
+      "horizontalAccuracy": 0.537824987148747,
+      "verticalAccuracy": 0.39102464870364306
+    },
+    {
+      "timestamp": 1774135323337,
+      "latitude": 37.78238379551115,
+      "longitude": -122.41001957585364,
+      "altitude": -17.96852886583656,
+      "heading": -121.65200909110432,
+      "headingAccuracy": 1.8995979767447602,
+      "horizontalAccuracy": 0.5382586425167047,
+      "verticalAccuracy": 0.3913228834420901
+    },
+    {
+      "timestamp": 1774135323567,
+      "latitude": 37.78238257345937,
+      "longitude": -122.41002141383484,
+      "altitude": -17.935617081820965,
+      "heading": -119.61095799024848,
+      "headingAccuracy": 1.9000646251807598,
+      "horizontalAccuracy": 0.5386919486519135,
+      "verticalAccuracy": 0.39162089124682997
+    },
+    {
+      "timestamp": 1774135323770,
+      "latitude": 37.782381510493465,
+      "longitude": -122.41002274878558,
+      "altitude": -17.938625941053033,
+      "heading": -118.00710867221802,
+      "headingAccuracy": 1.90046461547276,
+      "horizontalAccuracy": 0.5390630821253487,
+      "verticalAccuracy": 0.39187614998986187
+    },
+    {
+      "timestamp": 1774135324017,
+      "latitude": 37.7823802946288,
+      "longitude": -122.41002399777237,
+      "altitude": -17.942658443003893,
+      "heading": -112.91695731232005,
+      "headingAccuracy": 1.90093127574076,
+      "horizontalAccuracy": 0.5394957529709722,
+      "verticalAccuracy": 0.3921737451304469
+    },
+    {
+      "timestamp": 1774135324236,
+      "latitude": 37.78238129047401,
+      "longitude": -122.41002479008982,
+      "altitude": -18.037803704850376,
+      "heading": -110.29685900609147,
+      "headingAccuracy": 1.90139792417876,
+      "horizontalAccuracy": 0.5399280654427748,
+      "verticalAccuracy": 0.3924711080418272
+    },
+    {
+      "timestamp": 1774135324450,
+      "latitude": 37.7823806093897,
+      "longitude": -122.4100256757615,
+      "altitude": -18.03400981426239,
+      "heading": -109.78738052939929,
+      "headingAccuracy": 1.9017979144647599,
+      "horizontalAccuracy": 0.5402983496000252,
+      "verticalAccuracy": 0.3927258144670986
+    },
+    {
+      "timestamp": 1774135324679,
+      "latitude": 37.782379566458665,
+      "longitude": -122.41002735188779,
+      "altitude": -18.047915806993842,
+      "heading": -111.74480480746602,
+      "headingAccuracy": 1.90226457473276,
+      "horizontalAccuracy": 0.5407300320999526,
+      "verticalAccuracy": 0.3930227661555261
+    },
+    {
+      "timestamp": 1774135324936,
+      "latitude": 37.78237848160437,
+      "longitude": -122.41002898315678,
+      "altitude": -18.033662653528154,
+      "heading": -114.37724883057265,
+      "headingAccuracy": 1.9027312290867597,
+      "horizontalAccuracy": 0.5411613647836103,
+      "verticalAccuracy": 0.3933194898907215
+    },
+    {
+      "timestamp": 1774135325144,
+      "latitude": 37.782377433530264,
+      "longitude": -122.41003026035165,
+      "altitude": -18.029386189766228,
+      "heading": -116.1361032426843,
+      "headingAccuracy": 1.90319785977676,
+      "horizontalAccuracy": 0.5415923319989491,
+      "verticalAccuracy": 0.39361597505347445
+    },
+    {
+      "timestamp": 1774135325346,
+      "latitude": 37.78237644391749,
+      "longitude": -122.410031346447,
+      "altitude": -18.029280385933816,
+      "heading": -114.26147490299964,
+      "headingAccuracy": 1.9035978323207599,
+      "horizontalAccuracy": 0.5419614628453236,
+      "verticalAccuracy": 0.39386992967718953
+    },
+    {
+      "timestamp": 1774135325568,
+      "latitude": 37.78237542412029,
+      "longitude": -122.41003246089481,
+      "altitude": -18.013447921723127,
+      "heading": -114.61420280226695,
+      "headingAccuracy": 1.9040644689287598,
+      "horizontalAccuracy": 0.5423917997345111,
+      "verticalAccuracy": 0.39416600463017504
+    },
+    {
+      "timestamp": 1774135325808,
+      "latitude": 37.78237467995318,
+      "longitude": -122.41003352651754,
+      "altitude": -18.017925892956555,
+      "heading": -115.41374528328093,
+      "headingAccuracy": 1.9045310937067597,
+      "horizontalAccuracy": 0.542821784481253,
+      "verticalAccuracy": 0.39446184997404427
+    },
+    {
+      "timestamp": 1774135326013,
+      "latitude": 37.782374094961796,
+      "longitude": -122.41003450187876,
+      "altitude": -18.016614180989563,
+      "heading": -119.10034560138344,
+      "headingAccuracy": 1.90493105442276,
+      "horizontalAccuracy": 0.5431900688186688,
+      "verticalAccuracy": 0.3947152530662164
+    },
+    {
+      "timestamp": 1774135326237,
+      "latitude": 37.7823735698808,
+      "longitude": -122.41003549668024,
+      "altitude": -18.005622478201985,
+      "heading": -124.28005602899279,
+      "headingAccuracy": 1.90533106837276,
+      "horizontalAccuracy": 0.5435581525849424,
+      "verticalAccuracy": 0.3949685272902153
+    },
+    {
+      "timestamp": 1774135326444,
+      "latitude": 37.78237301215634,
+      "longitude": -122.41003649611677,
+      "altitude": -17.99248520284891,
+      "heading": -128.76603029596438,
+      "headingAccuracy": 1.9057977286387597,
+      "horizontalAccuracy": 0.5439872479629234,
+      "verticalAccuracy": 0.395263794501953
+    },
+    {
+      "timestamp": 1774135326650,
+      "latitude": 37.78237246684537,
+      "longitude": -122.41003711606128,
+      "altitude": -17.99021944589913,
+      "heading": -131.14874884399052,
+      "headingAccuracy": 1.90619771301476,
+      "horizontalAccuracy": 0.5443547654342399,
+      "verticalAccuracy": 0.3955166988932211
+    },
+    {
+      "timestamp": 1774135326874,
+      "latitude": 37.78237177291809,
+      "longitude": -122.41003771312029,
+      "altitude": -17.984820552170277,
+      "heading": -130.85028972019057,
+      "headingAccuracy": 1.9066643555367597,
+      "horizontalAccuracy": 0.5447832170112293,
+      "verticalAccuracy": 0.39581154606738395
+    },
+    {
+      "timestamp": 1774135327112,
+      "latitude": 37.782371172236864,
+      "longitude": -122.41003809576769,
+      "altitude": -17.979027515277267,
+      "heading": -130.85890138564986,
+      "headingAccuracy": 1.90713100397276,
+      "horizontalAccuracy": 0.5452113372359955,
+      "verticalAccuracy": 0.39610617760986117
+    }
+  ]
+}
