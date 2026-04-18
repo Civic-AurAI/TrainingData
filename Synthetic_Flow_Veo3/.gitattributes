@@ -1,0 +1,11 @@
+*.jpg filter=lfs diff=lfs merge=lfs -text
+Tenderloin_fruit_stand.mp4 filter=lfs diff=lfs merge=lfs -text
+Tenderloin_homeless.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_fixing_pothole.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_pothole_2.mp4 filter=lfs diff=lfs merge=lfs -text
+Tenderloin_care_providers_giving.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_fixing_pothole_2.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_no_pothole_2.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_no_pothole.mp4 filter=lfs diff=lfs merge=lfs -text
+Soma_pothole.mp4 filter=lfs diff=lfs merge=lfs -text
+Tenderloin_care_providers_giving_2.mp4 filter=lfs diff=lfs merge=lfs -text
